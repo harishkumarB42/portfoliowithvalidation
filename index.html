@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header >
+        <h1>My Portfolio</h1>
+        <h1>Web designer | IOT Developer | FSD Student  </h1><br><br>
+    
+     <nav>
+            <a href="#About Me">About Me</a>
+            <a href="#skills">skills</a>
+            <a href="#contact">Contact</a>
+     </nav>
+    </header>
+     <main id="About Me" style="margin-left: 20px;">
+        <img src="img.jpg" class="logo"alt="harish.com" style="height: 300px; width:200px; border-radius: 50%; border: 2px solid black;box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.72);
+        transition:0.5s ;">
+        <div>
+          <h2>About Me</h2>
+          <p>Hi!<span style="color:rgb(14, 13, 13)"><b>I am Harish Kumar</b></span> I am also student learning to build the future of the web.
+             I am currently mastering HTML5 and structural web design.
+             Aspiring IoT Developer and Web Designer currently pursuing
+             my studies in the programming sector. I am passionate about
+              crafting clean, responsive web layouts while exploring the
+               complexities of sensor integration and data connectivity. 
+               My goal is to create user-centric designs for the next
+                generation of smart technology</p>
+        </div>       
+     </main> 
+     <section id="skills" style="margin-left: 20px;"> 
+        <h2 >Skills</h2>
+        <div class="skills">
+          <div class="skills-card">
+             <h3>web design skill</h3>
+             <p><span ><b>HTML & CSS5-</b></span> Mastery of semantic tags and responsive design (making sites look good on phones and PCs).
+​                 <span ><b>UI/UX-</b></span> Principles Understanding user flow—how a person moves through your website.
+​                  <span ><b>JavaScript-</b></span> Adding "behavior" to your sites, like buttons that trigger actions.
+​                  <span ><b>Design Tool</b></span>  Familiarity with tools like Figma or Adobe XD to draft your designs before you code.</p>
+                   <a href="#" target="_blank">web design skills</a>
+           </div>           
+             <div class="skills-card">
+                <h3>Iot & Hardware skills</h3>
+                <p><span ><b>​C/C++ & Python-</b></span>  These are the primary languages used to program hardware like Arduino or Raspberry Pi.
+                   <span ><b>​Sensor Integration-</b></span>  Knowing how to read data from temperature, motion, or ultrasonic sensors.
+​                  <span ><b> Connectivity Protocols-</b></span>  Understanding how devices talk to each other (Wi-Fi, Bluetooth, or MQTT).
+                  <span ><b> ​API Fundamentals-</b></span>  Learning how to send data from a sensor to your HTML website.</p>
+                   <a href="#" target="_blank">hardware skills</a>
+            </div>       
+                 <div class="skills-card">
+                     <h3>Academic skills</h3>
+                     <p><span ><b>Object-Oriented Programming -</b></span> Organizing your code into "objects" (like a "SmartLight" object in an IoT project).
+                         <span ><b>​Data Structures & Algorithms-</b></span> Making your code fast and efficient.
+                        <span ><b> ​Problem Solving-</b></span> The ability to debug a circuit or fix a broken HTML link.</p>
+                        <a href="#" target="_blank">academic skills</a>
+                  
+                  </div>
+        </div>   
+        
+     </section>
+    
+     <main id="contact" style="margin-left: 20px; background-color:aquamarine;">
+        <form style="margin-left:2px; border: 2px solid;">
+        
+        <h2>Contact</h2>
+        <label><span style="color: red;">*</span>Full Name</label><br>
+        <input type="text" placeholder="enter your full name" required><br>
+        <label ><span style="color: red;">*</span>E-mail</label><br>
+        <input type="email" pattern="[a-z 0-9._%+-]+@[a-z 0-9.-] +\.[a-z]{2,}$   "placeholder="enter your mail" required><br>
+         <label ><span style="color: red;">*</span>Mobile number</label><br>
+         <input type="tel" placeholder="78904xxxxx" required><br>
+        <label for="gender" >Gender</label><br>
+        <input type="radio" name="gender">male
+        <input type="radio" name="gender">female<br>
+        <label >Nation</label><br>
+        <input type="checkbox" name="nation">indian
+        <input type="checkbox" name="nation">foreign
+         <br>
+         <label >City:</label>
+         <select>
+               <option>select your city</option>
+               <option >vellore</option>
+               <option >chennai</option>
+               <option >puducherry</option>
+               <option >madurai</option>
+               <option >trichy</option>
+
+         </select><br>
+         <label>Address</label><br>
+         <textarea row="5" ></textarea>
+         <br>
+         <label >Date:</label>
+            <input type="date"><br>
+            <label >Time:</label>
+            <input type="time"><br><br>
+
+         <input type="submit" value="Register" style="margin-left: 50%; background-color: blue;">
+   
+        </form>
+      </main> 
+     <div id="hi"style="margin-left:20px; border: 2px solid;width:500px;"><span>Contact us</span>
+       <br>Gmail:mrkinggodhari24@gmail.com<br>
+       Mobile no:8610043405
+     </div>
+
+  
+</body>
+</html>
